@@ -490,24 +490,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/orbitron@npm:^5.2.8":
-  version: 5.3.0
-  resolution: "@fontsource/orbitron@npm:5.3.0"
-  checksum: 10c0/132dd869f98f71eeeaf7536acf7ebba85fa71e1a06979750872ca4dd59acd3e5dbeec2432514074b51a985415e55808719dbc5673b663ce35c83365b4c89c207
+"@fontsource/orbitron@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@fontsource/orbitron@npm:6.0.0"
+  checksum: 10c0/43e9143ba3b060c5ba598fd9a594f68a8ac963638fad726895892491072cd3d38a13eab2383fc411f53ba020639cd858c88d0d4a9117f70c9764b6feccc12470
   languageName: node
   linkType: hard
 
-"@fontsource/rajdhani@npm:^5.2.7":
-  version: 5.3.0
-  resolution: "@fontsource/rajdhani@npm:5.3.0"
-  checksum: 10c0/9ed662c4bca9f2995fa7f5891c6ee6c12329c984d4ddf6756b33bccebc2cae761719fb4c3ee264c71ff544b7e804bea9b38917421a9f7bce1fcb124cc15a2da2
+"@fontsource/rajdhani@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@fontsource/rajdhani@npm:6.0.0"
+  checksum: 10c0/385e29b680206c0dad37dd807144b402f4aea22f1ffe8df43613eb5ed3f55e1a4926a56fda79d6f88f51a2a751f18d62518dd1bb4ff1740b645bc8f45dd045fb
   languageName: node
   linkType: hard
 
-"@fontsource/share-tech-mono@npm:^5.2.7":
-  version: 5.3.0
-  resolution: "@fontsource/share-tech-mono@npm:5.3.0"
-  checksum: 10c0/0f6b6b6fa56cdcdf76287f82a1ff06bb713e693ee610372283140a28acda0c831b058fbfb1de4dd29ef2ca9a20424767e2663ba7d71a9d498c422a531972b124
+"@fontsource/share-tech-mono@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@fontsource/share-tech-mono@npm:6.0.0"
+  checksum: 10c0/c4c50888fdc6f562106b53df0fae144df9813eff89d55547ecd238b7abaa639783ae8a70dabe7f60348df0abf8950ca50622284990401f4afb8f1a82e0c3c1a4
   languageName: node
   linkType: hard
 
@@ -7970,9 +7970,9 @@ __metadata:
   resolution: "weion-dev@workspace:."
   dependencies:
     "@biomejs/biome": "npm:2.6.7"
-    "@fontsource/orbitron": "npm:^5.2.8"
-    "@fontsource/rajdhani": "npm:^5.2.7"
-    "@fontsource/share-tech-mono": "npm:^5.2.7"
+    "@fontsource/orbitron": "npm:^6.0.0"
+    "@fontsource/rajdhani": "npm:^6.0.0"
+    "@fontsource/share-tech-mono": "npm:^6.0.0"
     "@react-three/drei": "npm:^10.0.0"
     "@react-three/fiber": "npm:^9.0.0"
     "@react-three/postprocessing": "npm:^3.0.4"
